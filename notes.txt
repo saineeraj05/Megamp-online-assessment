@@ -1,0 +1,30 @@
+MEGAMP - BATTERY WARRANTY CLAIMS DASHBOARD
+Project Notes
+
+1. Project Overview
+
+The dashboard is developed using HTML, CSS and JavaScript in a single HTML file. It displays 15 sample warranty claims, with summary cards, search, status filtering and options to update claim statuses. The summary cards and table update immediately after a status change.
+
+I have also included confirmation dialogs for approval and rejection, localStorage to retain changes after a page refresh, and a reset button to restore the original sample data.
+
+2. How to Run
+
+Open index.html in a web browser. No additional software, packages or backend server are required. The proposed backend design is provided separately in proposal.pdf.
+
+3. Current Limitations
+
+The dashboard uses fictional data. Changes are stored locally in the browser and are not shared across users or devices. Authentication, role-based access control and database integration are not implemented in this frontend demonstration.
+
+4. Future Improvements
+
+Given more time, I would:
+- Develop a Flask REST API and connect it to PostgreSQL for centralized data storage.
+- Implement employee login and role-based permissions.
+- Maintain a history of claim status changes for auditing.
+- Add inspection reports and rejection reasons to each claim.
+- Include pagination, CSV export and claim analytics for larger datasets.
+- Add automated tests for claim workflows and API endpoints.
+
+5. AI Tools Used
+
+I used CHATGPT to understand the assignment requirements, generate and improve the frontend code, and to assist with drafting the backend proposal and project notes. I ran the dashboard and manually tested the search, filters, status transitions, confirmation dialogs, local storage and reset functionality.
